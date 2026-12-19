@@ -16,8 +16,8 @@ public:
                 return false;
         }
         
-        if(st.size() > s.size())
-                return false;
+        // if(st.size() > s.size())
+        //         return false;
         return false;
     }
 };
